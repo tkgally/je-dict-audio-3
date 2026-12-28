@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio spot check 2026-12-28</title>
+<style>
+:root { --bg:#fafafa; --fg:#1a1a1a; --muted:#666; --card:#fff; --border:#ddd;
+        --ok:#15803d; --err:#b91c1c; --unsure:#a16207; --accent:#2563eb; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#111; --fg:#eee; --muted:#aaa; --card:#1c1c1c; --border:#333;
+          --ok:#4ade80; --err:#f87171; --unsure:#facc15; --accent:#60a5fa; } }
+body { margin:0; background:var(--bg); color:var(--fg);
+       font:16px/1.5 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif; }
+main { max-width:860px; margin:0 auto; padding:16px; }
+h1 { font-size:1.4rem; margin:0.5rem 0; } h2 { font-size:1.15rem; margin:1.6rem 0 0.4rem; }
+.intro { color:var(--muted); } .intro p { margin:0.4rem 0; }
+.bar { position:sticky; top:0; background:var(--bg); padding:8px 0; border-bottom:1px solid var(--border);
+       display:flex; gap:8px; flex-wrap:wrap; align-items:center; z-index:1; }
+.bar button { font:inherit; padding:4px 10px; border:1px solid var(--border); border-radius:6px;
+              background:var(--card); color:var(--fg); cursor:pointer; }
+.count { color:var(--muted); font-size:0.9rem; }
+.clip { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:10px 12px; margin:8px 0; }
+.clip .ja { font-size:1.15rem; } .clip .rd { color:var(--muted); font-size:0.9rem; }
+.clip .en { font-size:0.9rem; } .clip .meta { color:var(--muted); font-size:0.8rem; }
+.clip audio { width:100%; max-width:420px; height:36px; margin:6px 0; }
+.rate { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+.rate button { font:inherit; min-width:44px; padding:2px 10px; border:1px solid var(--border);
+               border-radius:6px; background:var(--card); color:var(--fg); cursor:pointer; }
+.rate button.on[data-r=ok] { border-color:var(--ok); color:var(--ok); font-weight:600; }
+.rate button.on[data-r=err] { border-color:var(--err); color:var(--err); font-weight:600; }
+.rate button.on[data-r=unsure] { border-color:var(--unsure); color:var(--unsure); font-weight:600; }
+.rate input { flex:1; min-width:140px; font:inherit; font-size:0.9rem; padding:2px 6px;
+              border:1px solid var(--border); border-radius:6px; background:var(--card); color:var(--fg); }
+</style>
+</head>
+<body>
+<main>
+<h1>Audio spot check 2026-12-28</h1>
+<div class="intro"><p>Recordings the dictionary accepted since the last spot check, the riskiest first (a checker objected, or it took more than one attempt), then a random sample.</p><p>Listen to each and mark ✓ correct, ✗ wrong (any misread, missing, added or repeated word) or ? unsure; a comment helps with ✗. Then press <b>Download ratings</b> and upload the file to je-dict-1 at <code>audio/spotchecks/</code> (GitHub: Add file → Upload files). The next audio run adds your verdicts to the regression suite and re-records anything you marked wrong.</p></div>
+<div class="bar">
+  <button id="dl" type="button">Download ratings (JSON)</button>
+  <button id="cp" type="button">Copy ratings</button>
+  <span class="count" id="count"></span>
+</div>
+<div class="clip" data-key="34206_gojuukata_ex3">
+  <div class="ja" lang="ja">五十肩と言っても、四十代や六十代でなる人も少なくない。</div>
+  <div class="rd" lang="ja">ごじゅうかたといっても、よんじゅうだいやろくじゅうだいでなるひともすくなくない。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34206_gojuukata_ex3.369247f2.mp3"></audio>
+  <div class="meta">34206_gojuukata_ex3 · Kore · 2026-12-04T02:11:19Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 5</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34276_yuutaan_ex1">
+  <div class="ja" lang="ja">ここでUターンしよう。</div>
+  <div class="rd" lang="ja">ここでゆーたーんしよう</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34276_yuutaan_ex1.9699f408.mp3"></audio>
+  <div class="meta">34276_yuutaan_ex1 · Kore · 2026-12-07T01:21:37Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 5</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34476_guuguu_ex2">
+  <div class="ja" lang="ja">父はソファでぐうぐういびきをかいていた。</div>
+  <div class="rd" lang="ja">ちちはソファでぐうぐういびきをかいていた。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34476_guuguu_ex2.db977e2d.mp3"></audio>
+  <div class="meta">34476_guuguu_ex2 · Charon · 2026-12-19T02:46:55Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 5</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34705_mushakusha_ex2">
+  <div class="ja" lang="ja">むしゃくしゃしたので、カラオケで思いきり歌った。</div>
+  <div class="rd" lang="ja">むしゃくしゃしたので、カラオケでおもいきりうたった。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34705_mushakusha_ex2.6c04e595.mp3"></audio>
+  <div class="meta">34705_mushakusha_ex2 · Erinome · 2026-12-23T16:08:09Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 5</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34770_honken_ex3">
+  <div class="ja" lang="ja">本件につきましては、担当者より改めてご連絡いたします。</div>
+  <div class="rd" lang="ja">ほんけんにつきましては、たんとうしゃよりあらためてごれんらくいたします。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34770_honken_ex3.21b19322.mp3"></audio>
+  <div class="meta">34770_honken_ex3 · Kore · 2026-12-23T16:08:09Z · a checker objected (kana:google/gemini-3.8-flash); accepted on attempt 5</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34422_kakarikan_ex2">
+  <div class="ja" lang="ja">空港で係官にパスポートを見せた。</div>
+  <div class="rd" lang="ja">くうこうでかかりかんにパスポートをみせた。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34422_kakarikan_ex2.fb39a378.mp3"></audio>
+  <div class="meta">34422_kakarikan_ex2 · Iapetus · 2026-12-15T03:14:13Z · a checker objected (kana:google/gemini-3.8-flash); accepted on attempt 4</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34465_hanryuu_ex1">
+  <div class="ja" lang="ja">韓流ドラマにはまっている。</div>
+  <div class="rd" lang="ja">はんりゅうドラマにはまっている。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34465_hanryuu_ex1.23c9ce39.mp3"></audio>
+  <div class="meta">34465_hanryuu_ex1 · Charon · 2026-12-15T03:14:13Z · a checker objected (kana:thinkingmachines/inkling); accepted on attempt 4</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34547_sanga_ex2">
+  <div class="ja" lang="ja">美しい山河を次の世代に残したい。</div>
+  <div class="rd" lang="ja">うつくしいさんがをつぎのせだいにのこしたい。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34547_sanga_ex2.3238ff4c.mp3"></audio>
+  <div class="meta">34547_sanga_ex2 · Kore · 2026-12-22T05:21:06Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 4</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34606_jinmingen_ex1">
+  <div class="ja" lang="ja">円を人民元に両替した。</div>
+  <div class="rd" lang="ja">えんをじんみんげんにりょうがえした。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34606_jinmingen_ex1.2c636d5d.mp3"></audio>
+  <div class="meta">34606_jinmingen_ex1 · Erinome · 2026-12-23T01:21:10Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 4</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34738_ubaguruma_ex2">
+  <div class="ja" lang="ja">祖父は古い乳母車を直した。</div>
+  <div class="rd" lang="ja">そふはふるいうばぐるまをなおした。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34738_ubaguruma_ex2.c6c08368.mp3"></audio>
+  <div class="meta">34738_ubaguruma_ex2 · Iapetus · 2026-12-23T16:08:09Z · a checker objected (kana:google/gemini-3.8-flash); accepted on attempt 4</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="35000_jitsubo_ex1">
+  <div class="ja" lang="ja">彼女は実母を知らない。</div>
+  <div class="rd" lang="ja">かのじょはじつぼをしらない。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/35000/35000_jitsubo_ex1.6c9cc9a2.mp3"></audio>
+  <div class="meta">35000_jitsubo_ex1 · Kore · 2026-12-26T17:40:28Z · a checker objected (kana:google/gemini-3.8-flash); accepted on attempt 4</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="04532_teiin_ex1">
+  <div class="ja" lang="ja">定員は50人です。</div>
+  <div class="rd" lang="ja">ていいんはごじゅうにんです</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/04500/04532_teiin_ex1.14e2a03e.mp3"></audio>
+  <div class="meta">04532_teiin_ex1 · Kore · 2026-12-19T02:46:55Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34000_ninomai_ex3">
+  <div class="ja" lang="ja">前の社長の二の舞にならないよう、慎重に計画を立てた。</div>
+  <div class="rd" lang="ja">まえのしゃちょうのにのまいにならないよう、しんちょうにけいかくをたてた。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34000_ninomai_ex3.42333c03.mp3"></audio>
+  <div class="meta">34000_ninomai_ex3 · Erinome · 2026-11-28T02:14:46Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34069_reddo_ex1">
+  <div class="ja" lang="ja">レッドのワンピース。</div>
+  <div class="rd" lang="ja">レッドのワンピース。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34069_reddo_ex1.e11b7c67.mp3"></audio>
+  <div class="meta">34069_reddo_ex1 · Charon · 2026-11-30T01:37:16Z · a checker objected (kana:google/gemini-3.8-flash); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34078_buraun_ex3">
+  <div class="ja" lang="ja">このバッグは黒とブラウンの二色からお選びいただけます。</div>
+  <div class="rd" lang="ja">このバッグはくろとブラウンのにしょくからおえらびいただけます。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34078_buraun_ex3.9bf1dc2d.mp3"></audio>
+  <div class="meta">34078_buraun_ex3 · Kore · 2026-11-30T01:37:16Z · a checker objected (kana:thinkingmachines/inkling); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34111_kohakuiro_ex3">
+  <div class="ja" lang="ja">長く寝かせた梅酒は、透き通った琥珀色になる。</div>
+  <div class="rd" lang="ja">ながくねかせたうめしゅは、すきとおったこはくいろになる。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34111_kohakuiro_ex3.052e2273.mp3"></audio>
+  <div class="meta">34111_kohakuiro_ex3 · Charon · 2026-11-30T01:37:16Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34173_yakiageru_ex2">
+  <div class="ja" lang="ja">オーブンで四十分かけて焼き上げた。</div>
+  <div class="rd" lang="ja">オーブンでよんじっぷんかけてやきあげた。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34173_yakiageru_ex2.b17e81c5.mp3"></audio>
+  <div class="meta">34173_yakiageru_ex2 · Erinome · 2026-12-04T02:11:19Z · a checker objected (kana:google/gemini-3.8-flash); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34276_yuutaan_ex5">
+  <div class="ja" lang="ja">お盆明けはUターンラッシュで道路が混む。</div>
+  <div class="rd" lang="ja">おぼんあけはゆーたーんらっしゅでどうろがこむ</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34276_yuutaan_ex5.c924fec7.mp3"></audio>
+  <div class="meta">34276_yuutaan_ex5 · Kore · 2026-12-07T01:21:37Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34368_beppin_ex3">
+  <div class="ja" lang="ja">近所のおばあさんに「別嬪さんやね」と褒められた。</div>
+  <div class="rd" lang="ja">きんじょのおばあさんに「べっぴんさんやね」とほめられた。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34368_beppin_ex3.75443089.mp3"></audio>
+  <div class="meta">34368_beppin_ex3 · Erinome · 2026-12-12T10:25:51Z · a checker objected (kana:openai/gpt-audio-mini); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34396_nekuzure_ex1">
+  <div class="ja" lang="ja">野菜が値崩れした。</div>
+  <div class="rd" lang="ja">やさいがねくずれした。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34396_nekuzure_ex1.deede391.mp3"></audio>
+  <div class="meta">34396_nekuzure_ex1 · Kore · 2026-12-15T03:14:13Z · a checker objected (kana:thinkingmachines/inkling); accepted on attempt 3</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34494_ge_ex3">
+  <div class="ja" lang="ja">彼は意味ありげな顔でこちらを見た。</div>
+  <div class="rd" lang="ja">かれはいみありげなかおでこちらをみた。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34494_ge_ex3.88d8b4da.mp3"></audio>
+  <div class="meta">34494_ge_ex3 · Kore · 2026-12-19T02:46:55Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34528_nenjiru_ex2">
+  <div class="ja" lang="ja">手を合わせて家族の無事を念じる。</div>
+  <div class="rd" lang="ja">てをあわせてかぞくのぶじをねんじる。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34528_nenjiru_ex2.835d6139.mp3"></audio>
+  <div class="meta">34528_nenjiru_ex2 · Charon · 2026-12-22T05:21:06Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34359_aikontakuto_ex3">
+  <div class="ja" lang="ja">二人は言葉を交わさず、アイコンタクトだけで合図を送り合った。</div>
+  <div class="rd" lang="ja">ふたりはことばをかわさず、アイコンタクトだけであいずをおくりあった。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34359_aikontakuto_ex3.63ae0c6f.mp3"></audio>
+  <div class="meta">34359_aikontakuto_ex3 · Charon · 2026-12-12T10:25:51Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34236_beekingupaudaa_ex2">
+  <div class="ja" lang="ja">小麦粉とベーキングパウダーを混ぜる。</div>
+  <div class="rd" lang="ja">こむぎことベーキングパウダーをまぜる。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34236_beekingupaudaa_ex2.0207a173.mp3"></audio>
+  <div class="meta">34236_beekingupaudaa_ex2 · Charon · 2026-12-07T01:21:37Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34444_kidoru_ex1">
+  <div class="ja" lang="ja">気取らない人だ。</div>
+  <div class="rd" lang="ja">きどらないひとだ。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34444_kidoru_ex1.97aea7de.mp3"></audio>
+  <div class="meta">34444_kidoru_ex1 · Kore · 2026-12-15T03:14:13Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34771_higoto_ex2">
+  <div class="ja" lang="ja">彼の日本語は日ごとに上手になっている。</div>
+  <div class="rd" lang="ja">かれのにほんごはひごとにじょうずになっている。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34771_higoto_ex2.2e07c567.mp3"></audio>
+  <div class="meta">34771_higoto_ex2 · Kore · 2026-12-23T16:08:09Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34133_mebunryou_ex2">
+  <div class="ja" lang="ja">母はいつも目分量で料理をする。</div>
+  <div class="rd" lang="ja">はははいつもめぶんりょうでりょうりをする。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34000/34133_mebunryou_ex2.a2a6aec8.mp3"></audio>
+  <div class="meta">34133_mebunryou_ex2 · Erinome · 2026-11-30T01:37:16Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34656_pekori_ex2">
+  <div class="ja" lang="ja">彼はぺこりと頭を下げて出て行った。</div>
+  <div class="rd" lang="ja">かれはぺこりとあたまをさげてでていった。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34656_pekori_ex2.080b9668.mp3"></audio>
+  <div class="meta">34656_pekori_ex2 · Charon · 2026-12-23T01:21:10Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34882_yusaburi_ex1">
+  <div class="ja" lang="ja">相手に揺さぶりをかける。</div>
+  <div class="rd" lang="ja">あいてにゆさぶりをかける。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34882_yusaburi_ex1.9542188d.mp3"></audio>
+  <div class="meta">34882_yusaburi_ex1 · Erinome · 2026-12-25T17:39:53Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+<div class="clip" data-key="34617_hottopureeto_ex3">
+  <div class="ja" lang="ja">ホットプレートは便利だが、使った後に洗うのが少し面倒だ。</div>
+  <div class="rd" lang="ja">ホットプレートはべんりだが、つかったあとにあらうのがすこしめんどうだ。</div>
+  
+  <audio controls preload="none" src="https://tkgally.github.io/je-dict-audio-3/34500/34617_hottopureeto_ex3.5e8a0434.mp3"></audio>
+  <div class="meta">34617_hottopureeto_ex3 · Iapetus · 2026-12-23T01:21:10Z</div>
+  <div class="rate"><button type="button" data-r="ok" title="Correct">✓</button>
+  <button type="button" data-r="err" title="Wrong">✗</button>
+  <button type="button" data-r="unsure" title="Unsure">?</button>
+  <input type="text" placeholder="comment (optional)" aria-label="comment"></div>
+</div>
+</main>
+<script>
+(function() {
+  var PAGE = "spotcheck-2026-12-28";
+  var KEY = 'audio-ratings:' + PAGE;
+  var ratings = {};
+  try { ratings = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { ratings = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(ratings)); } catch (e) {} count(); }
+  function count() {
+    var n = document.querySelectorAll('.clip').length, done = 0;
+    for (var k in ratings) if (ratings[k].r) done++;
+    document.getElementById('count').textContent = done + ' of ' + n + ' rated';
+  }
+  function paint(clip) {
+    var r = ratings[clip.dataset.key] || {};
+    clip.querySelectorAll('.rate button').forEach(function(b) { b.classList.toggle('on', b.dataset.r === r.r); });
+    var inp = clip.querySelector('.rate input'); if (inp) inp.value = r.c || '';
+  }
+  document.querySelectorAll('.clip').forEach(function(clip) {
+    paint(clip);
+    clip.querySelectorAll('.rate button').forEach(function(b) {
+      b.addEventListener('click', function() {
+        var k = clip.dataset.key, cur = ratings[k] || {};
+        cur.r = (cur.r === b.dataset.r) ? '' : b.dataset.r; ratings[k] = cur; paint(clip); save();
+      });
+    });
+    var inp = clip.querySelector('.rate input');
+    if (inp) inp.addEventListener('input', function() {
+      var k = clip.dataset.key, cur = ratings[k] || {}; cur.c = inp.value; ratings[k] = cur; save();
+    });
+    var au = clip.querySelector('audio');
+    if (au) au.addEventListener('play', function() {
+      document.querySelectorAll('audio').forEach(function(o) { if (o !== au) o.pause(); });
+    });
+  });
+  function payload() {
+    return JSON.stringify({page: PAGE, exported: new Date().toISOString(), ratings: ratings}, null, 1);
+  }
+  document.getElementById('dl').addEventListener('click', function() {
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([payload()], {type: 'application/json'}));
+    a.download = 'ratings_' + PAGE + '.json'; document.body.appendChild(a); a.click(); a.remove();
+  });
+  document.getElementById('cp').addEventListener('click', function() {
+    var t = payload();
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function() { alert('Copied.'); });
+    else prompt('Copy this:', t);
+  });
+  count();
+})();
+</script>
+</body>
+</html>
